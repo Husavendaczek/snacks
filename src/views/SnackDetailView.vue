@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
-import { CCard, CCardBody, CCardImage, CCardText, CCardTitle, CContainer } from '@coreui/vue'
+import { CCard, CCardBody, CCardTitle, CCol, CContainer, CChip, CRow } from '@coreui/vue'
 import { snacks } from '../data/snacks'
 
 const route = useRoute()
@@ -14,13 +14,126 @@ const snack = computed(() => {
 <template>
   <CContainer>
     <RouterLink to="/">Back to snacks</RouterLink>
-    <CCard v-if="snack" class="mt-3">
-      <CCardImage orientation="top" :src="snack.image" :alt="snack.name" />
-      <CCardBody>
-        <CCardTitle>{{ snack.name }}</CCardTitle>
-        <CCardText>{{ snack.description }}</CCardText>
-      </CCardBody>
-    </CCard>
+    <div v-if="snack" class="mt-3">
+      <img :src="snack.image" :alt="snack.name" class="snack-detail-image bottom-spacing" />
+      <CRow class="g-3 align-items-center bottom-spacing">
+        <CCol md="6">
+          <h1>{{ snack.name }}</h1>
+        </CCol>
+        <CCol md="6">
+          <div class="infos">
+            <div class="info-chips">
+              <CChip class="d-inline-flex align-items-center gap-2" color="warning">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <path d="M3 8h18" />
+                  <circle cx="7" cy="5.5" r=".5" />
+                  <circle cx="12" cy="5.5" r=".5" />
+                  <circle cx="17" cy="5.5" r=".5" />
+                  <rect x="6" y="11" width="12" height="7" rx="1" />
+                  <path d="M10 13.5h4" />
+                </svg>
+                <span>{{ snack.preheat }}°C Ober-/Unterhitze</span>
+              </CChip>
+              <CChip class="d-inline-flex align-items-center gap-2" color="danger">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <path d="M3 8h18" />
+                  <circle cx="7" cy="5.5" r=".5" />
+                  <circle cx="12" cy="5.5" r=".5" />
+                  <circle cx="17" cy="5.5" r=".5" />
+                  <rect x="6" y="11" width="12" height="7" rx="1" />
+                  <path d="M10 13.5h4" />
+                </svg>
+                <span>{{ snack.bakingDuration }} Minuten</span>
+              </CChip>
+            </div>
+          </div>
+        </CCol>
+      </CRow>
+
+      <CRow class="bottom-spacing">
+        <CCol md="4">
+          <CCard class="h-100">
+            <CCardBody>
+              <CCardTitle>Zutaten</CCardTitle>
+              <ul>
+                <li v-for="ingredient in snack.ingredients" :key="ingredient">{{ ingredient }}</li>
+              </ul>
+            </CCardBody>
+          </CCard>
+        </CCol>
+      </CRow>
+
+      <CCard class="mb-3 bottom-spacing recipe-step">
+        <CCardBody>
+          <CCardTitle>Zubereitung</CCardTitle>
+          <ol>
+            <li v-for="recipeStep in snack.recipe" :key="recipeStep">{{ recipeStep }}</li>
+          </ol>
+        </CCardBody>
+      </CCard>
+    </div>
     <h1 v-else class="mt-3">Snack was already eaten</h1>
   </CContainer>
 </template>
+
+<style scoped>
+.bottom-spacing {
+  margin-bottom: 32px;
+}
+
+.recipe-step {
+  max-width: 680px;
+}
+
+.snack-detail-image {
+  display: block;
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+
+.infos {
+  text-align: right;
+}
+
+.info-chips {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+</style>
