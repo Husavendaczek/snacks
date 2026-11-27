@@ -1,0 +1,15 @@
+<script setup lang="ts">
+import { CContainer } from '@coreui/vue'
+</script>
+
+<template>
+  <CContainer>
+    <RouterLink to="/">Back to snacks</RouterLink>
+    <h1 class="mt-3">Nachweise</h1>
+    <p><a href='https://pngtree.com/freepng/a-whimsical-illustration-of-chocolate-chip-cookie-surrounded-by-sparkling-stars-and-colorful-candies_23353112.html' target='_blank' rel='noopener noreferrer'>favicon from pngtree.com</a></p>
+    <p>"Cookie Madita" von Madita van Hülsen</p>
+    <p>"Süße Weihnachtsbäckerei", bookwise GmbH, München</p>
+    <p><a href='https://biancazapatka.com/de/vegane-zimtsterne/' target='_blank' rel='noopener noreferrer'>Vegane Zimtsterne von Bianca Zapatka</a></p>
+    <p><a href='https://nataschakimberly.com/vegane-baerentatzen/#recipe' target='_blank' rel='noopener noreferrer'>Vegane Bärentatzen von Natascha Kimberly</a></p>
+  </CContainer>
+</template>

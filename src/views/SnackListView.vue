@@ -24,10 +24,17 @@ import { snacks } from '../data/snacks'
         </RouterLink>
       </CCol>
     </CRow>
+    <footer class="mt-5 pt-4 border-top text-center">
+      <RouterLink :to="{ name: 'references' }">Nachweise</RouterLink>
+    </footer>
   </CContainer>
 </template>
 
 <style scoped>
+h1 {
+  padding: 32px;
+  text-align: center;
+}
 .snack-caption {
   width: 100%;
   padding: 0.75rem 1rem;
