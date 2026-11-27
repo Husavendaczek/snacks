@@ -12,5 +12,6 @@ import BackToSnacksLink from '../components/BackToSnacksLink.vue'
     <p>"Süße Weihnachtsbäckerei", bookwise GmbH, München</p>
     <p><a href='https://biancazapatka.com/de/vegane-zimtsterne/' target='_blank' rel='noopener noreferrer'>Vegane Zimtsterne von Bianca Zapatka</a></p>
     <p><a href='https://nataschakimberly.com/vegane-baerentatzen/#recipe' target='_blank' rel='noopener noreferrer'>Vegane Bärentatzen von Natascha Kimberly</a></p>
+    <p><a href='https://amzn.eu/d/0d4BTc3B' target='_blank' rel='noopener noreferrer'>Form für Bärentatzen von Amazon</a></p>
   </CContainer>
 </template>

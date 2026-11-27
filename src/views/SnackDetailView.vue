@@ -117,6 +117,8 @@ const snack = computed(() => {
         </CCol>
       </CRow>
 
+      <CRow class="bottom-spacing">
+        
       <CCard class="mb-3 bottom-spacing recipe-step">
         <CCardBody>
           <CCardTitle>Zubereitung</CCardTitle>
@@ -125,6 +127,15 @@ const snack = computed(() => {
           </ol>
         </CCardBody>
       </CCard>
+      <CCol md="4" v-if="snack.secondImage">
+          <CCard class="h-100">
+            <CCardBody>
+              <CCardTitle>Backform</CCardTitle>
+              <img :src="snack.secondImage" :alt="snack.name + ' Backform'" class="snack-detail-image" />
+            </CCardBody>
+          </CCard>
+        </CCol>
+      </CRow>
     </div>
     <h1 v-else class="mt-3">Snack was already eaten</h1>
   </CContainer>

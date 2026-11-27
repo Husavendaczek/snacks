@@ -7,6 +7,7 @@ export interface Snack {
   name: string
   description: string
   image: string
+  secondImage?: string
   ingredients: string[]
   preheat: number
   bakingDuration: number
@@ -20,22 +21,37 @@ export const snacks: Snack[] = [
     name: 'Ausstecher',
     description: 'vegan, Mandeln',
     image: '/ausstecher.jpg',
-    ingredients: [],
+    ingredients: ['300g Mehl', '60g gemahlene Mandeln', '60g Zucker', '1 Pck. Vanillezucker', '1 Pck. Zitronenabrieb', '175g Margarine', '3 EL Sojamilch', 'Schokolade/Zitronenguss zum Verzieren', 'Lebensmittelfarbe zum Färben des Gusses', 'Streusel als Deko'],
     preheat: generalPreheat,
     bakingDuration: generalBakingDuration,
     fridgeDuration: generalFridgeDuration,
-    recipe: [],
+    recipe: [
+      'Mehl, Mandeln, Zucker, Vanillezucker und Zitronenabrieb in einer Schüssel mischen. Margarine und Sojamilch hinzufügen und zu einem glatten Teig verkneten.',
+      generalFridgeDuration + ' im Kühlschrank ruhen lassen.',
+      'Backofen auf ' + generalPreheat + '°C Ober-/Unterhitze vorheizen.',
+      'Arbeitsfläche mit Mehl bestäuben und den Teig ca. 3-5 mm dick ausrollen. Mit Ausstechformen Kekse ausstechen und auf ein mit Backpapier ausgelegtes Backblech legen.',
+      'Im vorgeheizten Backofen bei ' + generalPreheat + '°C Ober-/Unterhitze ca. ' + generalBakingDuration + ' Minuten backen.',
+      'Nach dem Abkühlen mit Schokolade oder Zitronenguss bestreichen und mit Streuseln dekorieren. Zitronenguss durch 60g Puderzucker und 1-2 EL Zitronensaft anrühren. Optional mit Lebensmittelfarbe einfärben.',
+    ],
   },
   {
     id: 'baerentatzen',
     name: 'Bärentatzen',
     description: 'vegan, Schokolade, Mandeln',
     image: '/baerentatzen.jpg',
-    ingredients: [],
+    secondImage: '/backform.png',
+    ingredients: ['250g Margarine', '90g Zucker', '1 Pck. Vanillezucker', '180g Mehl', '120g Speisestärke', '80g gemahlene Mandeln',  '50g Backkakao','100g Zartbitterschokolade'],
     preheat: generalPreheat,
     bakingDuration: generalBakingDuration,
     fridgeDuration: generalFridgeDuration,
-    recipe: [],
+    recipe: [
+      'Margarine, Zucker und Vanillezucker cremig aufschlagen. Mehl, Speisestärke, Mandeln und Backkakao mischen und unter die Margarine-Zucker-Mischung rühren.',
+      generalFridgeDuration + ' im Kühlschrank ruhen lassen.',
+      'Backofen auf ' + generalPreheat + '°C Ober-/Unterhitze vorheizen.',
+      'Kleine Kugeln formen und in einem Teller mit Zucker wälzen. Die Kugel in eine Form für Bärentatzen drücken, herausnehmen und auf ein mit Backpapier ausgelegtes Backblech legen. Alternativ mit der Hand länglich formen, flach drücken und mit einer Gabel einen Abdruck machen.',
+      'Im vorgeheizten Backofen bei ' + generalPreheat + '°C Ober-/Unterhitze ca. ' + generalBakingDuration + ' Minuten backen.',
+      'Schokolade im Wasserbad schmelzen. Die abgekühlten Bärentatzen in Schokolade tauchen und auf dem Backpapier trocknen lassen. (Auf einem Gitter brechen sie oft nach dem Abkühlen auseinander.)',
+    ],
   },
   {
     id: 'erdnussbrezeln',
@@ -71,24 +87,31 @@ export const snacks: Snack[] = [
     name: 'Marmeladenkekse',
     description: 'vegan, Mandeln, Marmelade',
     image: '/marmeladen.jpg',
-    ingredients: [],
+    ingredients: ['300g Mehl', '60g gemahlene Mandeln', '60g Zucker', '1 Pck. Vanillezucker', '1 Pck. Zitronenabrieb', '175g Margarine', '3 EL Sojamilch', 'Marmelade, z.B. Erdbeer-Johannisbeere'],
     preheat: generalPreheat,
     bakingDuration: generalBakingDuration,
     fridgeDuration: generalFridgeDuration,
-    recipe: [],
+    recipe: [
+      'Mehl, Mandeln, Zucker, Vanillezucker und Zitronenabrieb in einer Schüssel mischen. Margarine und Sojamilch hinzufügen und zu einem glatten Teig verkneten.',
+      generalFridgeDuration + ' im Kühlschrank ruhen lassen.',
+      'Backofen auf ' + generalPreheat + '°C Ober-/Unterhitze vorheizen.',
+      'Arbeitsfläche mit Mehl bestäuben und den Teig ca. 3-5 mm dick ausrollen. Mit Ausstechformen Kekse ausstechen und auf ein mit Backpapier ausgelegtes Backblech legen.',
+      'Im vorgeheizten Backofen bei ' + generalPreheat + '°C Ober-/Unterhitze ca. ' + generalBakingDuration + ' Minuten backen.',
+      'Nach dem Abkühlen jeweils zwei Kekse mit Marmelade zusammenkleben.',
+    ],
   },
   {
     id: 'schokokugeln',
     name: 'Schokokugeln',
     description: 'vegan, Schokolade, Mandeln',
     image: '/schokokugeln.jpg',
-    ingredients: ['50g Zartbitterschokolade', '250g Mehl', '100g gemahlene Mandeln', '100g Puderzucker', '2 EL Backkakao', '1/4 TL Muskatnuss', '175g Margarine', '2 EL Sojamilch', '3 EL Zucker', '1 Pck. Vanillezucker'],
+    ingredients: ['50g Zartbitterschokolade', '250g Mehl', '100g gemahlene Mandeln', '80g Puderzucker', '2 EL Backkakao', '1/4 TL Muskatnuss', '175g Margarine', '2 EL Sojamilch', '3 EL Zucker', '1 Pck. Vanillezucker'],
     preheat: generalPreheat,
     bakingDuration: 15,
     fridgeDuration: generalFridgeDuration,
     recipe: [
       'Schokolade fein reiben und mit Mehl, Mandeln, Puderzucker, 1 EL Backkakao, Muskatnuss in einer Schüssel mischen. Margarine und Sojamilch hinzufügen und zu einem glatten Teig verkneten.',
-      '1h im Kühlschrank ruhen lassen.',
+      generalFridgeDuration + ' im Kühlschrank ruhen lassen.',
       'Backofen auf ' + generalPreheat + '°C Ober-/Unterhitze vorheizen.',
       'Teig zu kleinen Kugeln (walnussgroß) formen und auf ein mit Backpapier ausgelegtes Backblech legen.',
       'Im vorgeheizten Backofen bei ' + generalPreheat + '°C Ober-/Unterhitze ca. 15 Minuten backen.',
