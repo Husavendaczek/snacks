@@ -21,6 +21,6 @@ const snack = computed(() => {
         <CCardText>{{ snack.description }}</CCardText>
       </CCardBody>
     </CCard>
-    <h1 v-else class="mt-3">Snack not found</h1>
+    <h1 v-else class="mt-3">Snack was already eaten</h1>
   </CContainer>
 </template>

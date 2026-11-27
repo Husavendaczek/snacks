@@ -21,7 +21,7 @@ export const snacks: Snack[] = [
   {
     id: 'haferkekse',
     name: 'Haferkekse',
-    description: 'vegan, Hafermilch, optional: Kaffee',
+    description: 'vegan, Hafermilch, Schokolade',
     image: '/haferkekse.jpg',
   },
   {
