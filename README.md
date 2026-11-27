@@ -48,10 +48,6 @@ npm run lint
 ```
 
 TODOs
-- favicon as cookie
-- Zutaten linksbündig und rechtsbündig dazu ChipLabels
 - zuerst Chiplabel Kühlschrank
-- Icon für Zeit mit Backofen kombinieren
-- Bild kleiner
 - url snacks2share
 - netlify publish

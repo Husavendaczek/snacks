@@ -1,10 +1,11 @@
 <script setup lang="ts">
 import { CContainer } from '@coreui/vue'
+import BackToSnacksLink from '../components/BackToSnacksLink.vue'
 </script>
 
 <template>
   <CContainer>
-    <RouterLink to="/">Back to snacks</RouterLink>
+    <BackToSnacksLink />
     <h1 class="mt-3">Nachweise</h1>
     <p><a href='https://pngtree.com/freepng/a-whimsical-illustration-of-chocolate-chip-cookie-surrounded-by-sparkling-stars-and-colorful-candies_23353112.html' target='_blank' rel='noopener noreferrer'>favicon from pngtree.com</a></p>
     <p>"Cookie Madita" von Madita van Hülsen</p>

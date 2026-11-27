@@ -3,6 +3,7 @@ import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { CCard, CCardBody, CCardTitle, CCol, CContainer, CChip, CRow } from '@coreui/vue'
 import { snacks } from '../data/snacks'
+import BackToSnacksLink from '../components/BackToSnacksLink.vue'
 
 const route = useRoute()
 const snack = computed(() => {
@@ -13,7 +14,7 @@ const snack = computed(() => {
 
 <template>
   <CContainer>
-    <RouterLink to="/">Back to snacks</RouterLink>
+    <BackToSnacksLink />
     <div v-if="snack" class="mt-3">
       <img :src="snack.image" :alt="snack.name" class="snack-detail-image bottom-spacing" />
       <CRow class="g-3 align-items-center bottom-spacing">
