@@ -24,6 +24,27 @@ const snack = computed(() => {
         <CCol md="6">
           <div class="infos">
             <div class="info-chips">
+              <CChip v-if="snack.fridgeDuration" class="d-inline-flex align-items-center gap-2" color="info">
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 12V2M12 6 9 3M12 6l3-3" />
+                  <path d="M12 12V2M12 6 9 3M12 6l3-3" transform="rotate(60 12 12)" />
+                  <path d="M12 12V2M12 6 9 3M12 6l3-3" transform="rotate(120 12 12)" />
+                  <path d="M12 12V2M12 6 9 3M12 6l3-3" transform="rotate(180 12 12)" />
+                  <path d="M12 12V2M12 6 9 3M12 6l3-3" transform="rotate(240 12 12)" />
+                  <path d="M12 12V2M12 6 9 3M12 6l3-3" transform="rotate(300 12 12)" />
+                </svg>
+                <span>{{ snack.fridgeDuration }} im Kühlschrank</span>
+              </CChip>
               <CChip class="d-inline-flex align-items-center gap-2" color="warning">
                 <svg
                   aria-hidden="true"
