@@ -10,10 +10,15 @@ import { snacks } from '../data/snacks'
       <CCol v-for="snack in snacks" :key="snack.id" xs="12" md="4">
         <RouterLink
           :to="{ name: 'snack-detail', params: { id: snack.id } }"
-          class="d-block h-100 text-decoration-none text-reset"
+          class="snack-card-link d-block h-100 text-decoration-none text-reset"
         >
           <CCard class="h-100">
-            <CCardImage orientation="top" :src="snack.image" :alt="snack.name" />
+            <CCardImage
+              class="snack-card-image"
+              orientation="top"
+              :src="snack.image"
+              :alt="snack.name"
+            />
             <CCardImageOverlay class="d-flex flex-column justify-content-end p-0">
               <div class="snack-caption">
                 <CCardTitle class="text-on-white mb-1">{{ snack.name }}</CCardTitle>
@@ -35,6 +40,16 @@ h1 {
   padding: 32px;
   text-align: center;
 }
+
+.snack-card-link :deep(.snack-card-image) {
+  transition: filter 0.2s ease;
+}
+
+.snack-card-link:hover :deep(.snack-card-image),
+.snack-card-link:focus-visible :deep(.snack-card-image) {
+  filter: brightness(0.75);
+}
+
 .snack-caption {
   width: 100%;
   padding: 0.75rem 1rem;
