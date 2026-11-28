@@ -1,0 +1,20 @@
+:root {
+  --cui-primary: #2e6f40;
+  --cui-primary-rgb: 46, 111, 64;
+  --cui-link-color: var(--cui-primary);
+  --cui-link-color-rgb: var(--cui-primary-rgb);
+  --cui-link-hover-color: #245934;
+  --cui-link-hover-color-rgb: 36, 89, 52;
+}
+
+.btn-primary {
+  --cui-btn-bg: var(--cui-primary);
+  --cui-btn-border-color: var(--cui-primary);
+  --cui-btn-hover-bg: #245934;
+  --cui-btn-hover-border-color: #224f30;
+  --cui-btn-active-bg: #224f30;
+  --cui-btn-active-border-color: #1f482b;
+  --cui-btn-focus-shadow-rgb: var(--cui-primary-rgb);
+  --cui-btn-disabled-bg: var(--cui-primary);
+  --cui-btn-disabled-border-color: var(--cui-primary);
+}

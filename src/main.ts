@@ -3,6 +3,7 @@ import App from './App.vue'
 import router from './router'
 import { CCard, CCardImage, CCardBody, CCardTitle, CButton, CCardText } from '@coreui/vue'
 import '@coreui/coreui/dist/css/coreui.min.css'
+import './assets/theme.css'
 
 const app = createApp(App)
 
