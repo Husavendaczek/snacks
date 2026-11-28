@@ -19,7 +19,7 @@ export const snacks: Snack[] = [
   {
     id: 'ausstecher',
     name: 'Ausstecher',
-    description: 'vegan, Mandeln',
+    description: 'vegan, Mandeln, Lebensmittelfarbe',
     image: '/ausstecher.jpg',
     ingredients: ['300g Mehl', '60g gemahlene Mandeln', '60g Zucker', '1 Pck. Vanillezucker', '1 Pck. Zitronenabrieb', '175g Margarine', '3 EL Sojamilch', 'Schokolade/Zitronenguss zum Verzieren', 'Lebensmittelfarbe zum Färben des Gusses', 'Streusel als Deko'],
     preheat: generalPreheat,
@@ -37,7 +37,7 @@ export const snacks: Snack[] = [
   {
     id: 'baerentatzen',
     name: 'Bärentatzen',
-    description: 'vegan, Schokolade, Mandeln',
+    description: 'vegan, Mandeln, Schokolade',
     image: '/baerentatzen.jpg',
     secondImage: '/backform.png',
     ingredients: ['250g Margarine', '90g Zucker', '1 Pck. Vanillezucker', '180g Mehl', '120g Speisestärke', '80g gemahlene Mandeln',  '50g Backkakao','100g Zartbitterschokolade'],
@@ -51,6 +51,21 @@ export const snacks: Snack[] = [
       'Kleine Kugeln formen und in einem Teller mit Zucker wälzen. Die Kugel in eine Form für Bärentatzen drücken, herausnehmen und auf ein mit Backpapier ausgelegtes Backblech legen. Alternativ mit der Hand länglich formen, flach drücken und mit einer Gabel einen Abdruck machen.',
       'Im vorgeheizten Backofen bei ' + generalPreheat + '°C Ober-/Unterhitze ca. ' + generalBakingDuration + ' Minuten backen.',
       'Schokolade im Wasserbad schmelzen. Die abgekühlten Bärentatzen in Schokolade tauchen und auf dem Backpapier trocknen lassen. (Auf einem Gitter brechen sie oft nach dem Abkühlen auseinander.)',
+    ],
+  },
+  {
+    id: 'einfacheKekse',
+    name: 'Einfache Kekse',
+    description: 'vegan, Mandeln, Schokolade',
+    image: '/einfacheKekse.jpg',
+    ingredients: ['80g Zucker', '90g Margarine', '200g Mehl', '50g gemahlene Mandeln', '1 TL Backpulver', '1/4 TL Salz', '120g Sojamilch', '50g Zartbitterschokoladendrops'],
+    preheat: generalPreheat,
+    bakingDuration: generalBakingDuration,
+    recipe: [
+      'Backofen auf ' + generalPreheat + '°C Ober-/Unterhitze vorheizen.',
+      'Zucker mit Margarine in einer Schüssel cremig aufschlagen. Mehl, Mandeln, Backpulver, Salz hinzufügen und unterrühren. Sojamilch hinzufügen und zu einem glatten Teig verkneten. Die Schokoladendrops einrühren.',
+      'Aus dem Teig 10-15 große Kekse formen und auf ein mit Backpapier ausgelegtes Backblech legen.',
+      'Im vorgeheizten Backofen bei ' + generalPreheat + '°C Ober-/Unterhitze ca. ' + generalBakingDuration + ' Minuten backen.'
     ],
   },
   {
@@ -73,13 +88,31 @@ export const snacks: Snack[] = [
   {
     id: 'haferkekse',
     name: 'Haferkekse',
-    description: 'vegan, Hafermilch, Schokolade',
+    description: 'vegan, Mandeln, Schokolade',
     image: '/haferkekse.jpg',
-    ingredients: [],
+    ingredients: ['80g Zucker', '90g Margarine', '200g Mehl', '50g gemahlene Mandeln', '90g Haferflocken', '1 TL Backpulver', '1/4 TL Salz', '150g Sojamilch', '50g Zartbitterschokoladendrops'],
     preheat: generalPreheat,
     bakingDuration: generalBakingDuration,
     recipe: [
       'Backofen auf ' + generalPreheat + '°C Ober-/Unterhitze vorheizen.',
+      'Zucker mit Margarine in einer Schüssel cremig aufschlagen. Mehl, Mandeln, Haferflocken, Backpulver, Salz hinzufügen und unterrühren. Sojamilch hinzufügen und zu einem glatten Teig verkneten. Die Schokoladendrops einrühren.',
+      'Aus dem Teig 15 große Kekse formen und auf ein mit Backpapier ausgelegtes Backblech legen.',
+      'Im vorgeheizten Backofen bei ' + generalPreheat + '°C Ober-/Unterhitze ca. ' + generalBakingDuration + ' Minuten backen.'
+    ],
+  },
+  {
+    id: 'kaffeekekse',
+    name: 'Kaffeekekse',
+    description: 'vegan, Mandeln, Schokolade, Kaffee',
+    image: '/kaffeekekse.jpg',
+    ingredients: ['135g Zucker', '90g Margarine', '200g Mehl', '50g gemahlene Mandeln', '1 TL Backpulver', '1/4 TL Salz', '120g Kaffee', '50g Zartbitterschokoladendrops'],
+    preheat: generalPreheat,
+    bakingDuration: generalBakingDuration,
+    recipe: [
+      'Backofen auf ' + generalPreheat + '°C Ober-/Unterhitze vorheizen.',
+      'Zucker mit Margarine in einer Schüssel cremig aufschlagen. Mehl, Mandeln, Backpulver, Salz hinzufügen und unterrühren. Kaffee hinzufügen und zu einem glatten Teig verkneten. Die Schokoladendrops einrühren.',
+      'Aus dem Teig 10 große Kekse formen und auf ein mit Backpapier ausgelegtes Backblech legen.',
+      'Im vorgeheizten Backofen bei ' + generalPreheat + '°C Ober-/Unterhitze ca. ' + generalBakingDuration + ' Minuten backen.'
     ],
   },
   {
@@ -103,7 +136,7 @@ export const snacks: Snack[] = [
   {
     id: 'schokokugeln',
     name: 'Schokokugeln',
-    description: 'vegan, Schokolade, Mandeln',
+    description: 'vegan, Mandeln, Schokolade',
     image: '/schokokugeln.jpg',
     ingredients: ['50g Zartbitterschokolade', '250g Mehl', '100g gemahlene Mandeln', '80g Puderzucker', '2 EL Backkakao', '1/4 TL Muskatnuss', '175g Margarine', '2 EL Sojamilch', '3 EL Zucker', '1 Pck. Vanillezucker'],
     preheat: generalPreheat,
@@ -123,21 +156,37 @@ export const snacks: Snack[] = [
     name: 'Swirl',
     description: 'vegan, Lebensmittelfarbe',
     image: '/swirl.jpg',
-    ingredients: [],
+    ingredients: ['300g Mehl', '80g Puderzucker', '1 Pck. Vanillezucker', '1 Prise Salz', '1 Pck. Orangenabrieb', '200g Margarine', 'Lebensmittelfarbe oder Backkakao'],
     preheat: generalPreheat,
     bakingDuration: generalBakingDuration,
     fridgeDuration: generalFridgeDuration,
-    recipe: [],
+    recipe: [
+      'Mehl, Puderzucker, Vanillezucker, Salz, Orangenabrieb in einer Schüssel mischen. Margarine hinzufügen und zu einem glatten Teig verkneten.',
+      'Den Teig in zwei Hälften teilen und eine Hälfte mit Lebensmittelfarbe oder Backkakao einfärben. Dazu die Hälfte gut durchkneten.',
+      'Beide Teigstücke zu einem kleinen Rechteck ausrollen. Die beiden Rechtecke übereinander legen und gemeinsam zu einem großen Rechteck ausrollen. Nun den Teig von der langen Seite her aufrollen.',
+      generalFridgeDuration + ' im Kühlschrank ruhen lassen.',
+      'Backofen auf ' + generalPreheat + '°C Ober-/Unterhitze vorheizen.',
+      'Die Rolle in ca. 1cm dicke Scheiben schneiden und auf ein mit Backpapier ausgelegtes Backblech legen.',
+      'Im vorgeheizten Backofen bei ' + generalPreheat + '°C Ober-/Unterhitze ca. ' + generalBakingDuration + ' Minuten backen.',
+      'Optional können die Ränder der Kekse in geschmolzener Schokolade und anschließend in Streuseln gewälzt werden.',
+    ],
   },
   {
     id: 'zimtsterne',
     name: 'Zimtsterne',
-    description: 'vegan, Mandeln',
+    description: 'vegan, Mandeln, Haselnüsse',
     image: '/zimtsterne.jpg',
-    ingredients: [],
+    ingredients: ['100g gemahlene Haselnüsse', '75g gemahlene Mandeln', '180g Puderzucker', '1 EL Zimt', '1 Prise Salz', '3 EL Zitronensaft', '2 EL Wasser'],
     preheat: generalPreheat,
-    bakingDuration: generalBakingDuration,
+    bakingDuration: 6,
     fridgeDuration: generalFridgeDuration,
-    recipe: [],
+    recipe: [
+      'Haselnüsse, Mandeln, 60g Puderzucker, Zimt, und Salz in einer Schüssel mischen. 1 EL Zitronensaft und Wasser hinzufügen und zu einem klebrigen Teig verarbeiten.',
+      generalFridgeDuration + ' im Kühlschrank ruhen lassen.',
+      'Backofen auf ' + generalPreheat + '°C Ober-/Unterhitze vorheizen.',
+      'Arbeitsfläche mit Mehl bestäuben und den Teig ca. 6mm dick ausrollen. Mit Sternformen ausstechen und auf ein mit Backpapier ausgelegtes Backblech legen.',
+      'Im vorgeheizten Backofen bei ' + generalPreheat + '°C Ober-/Unterhitze ca. 6 Minuten backen.',
+      '120g Puderzucker mit 2 EL Zitronensaft in einer kleinen Schüssel anrühren. Die abgekühlten Kekse mit Zitronenguss bestreichen.'
+    ],
   },
 ]

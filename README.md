@@ -46,8 +46,3 @@ npm run build
 ```sh
 npm run lint
 ```
-
-TODOs
-- zuerst Chiplabel Kühlschrank
-- url snacks2share
-- netlify publish
