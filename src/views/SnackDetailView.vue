@@ -85,7 +85,7 @@ const { handlePrint } = useVueToPrint({
                 </svg>
                 <span>{{ snack.fridgeDuration }} im Kühlschrank</span>
               </CChip>
-              <CChip class="d-inline-flex align-items-center gap-2" color="warning">
+              <CChip v-if="snack.preheat" class="d-inline-flex align-items-center gap-2" color="warning">
                 <svg
                   aria-hidden="true"
                   viewBox="0 0 24 24"
@@ -105,7 +105,7 @@ const { handlePrint } = useVueToPrint({
                 </svg>
                 <span>{{ snack.preheat }}°C Ober-/Unterhitze</span>
               </CChip>
-              <CChip class="d-inline-flex align-items-center gap-2" color="danger">
+              <CChip v-if="snack.bakingDuration" class="d-inline-flex align-items-center gap-2" color="danger">
                 <svg
                   aria-hidden="true"
                   viewBox="0 0 24 24"
