@@ -175,7 +175,7 @@ export const snacks: Snack[] = [
     id: 'waffeln',
     name: 'Waffeln',
     description: 'vegan',
-    image: '/waffeln.jpg',
+    image: '/waffeln2.jpg',
     ingredients: ['75g Puderzucker', '35g vegane Butter', '1 Prise Salz', '40ml geschmacksneutrales Öl', '300ml Sojamilch', '210g Mehl', '15g Vanillepuddingpulver', '12g Backpulver'],
     recipe: [
       'Puderzucker, Butter, Salz, Öl und Sojamilch in einer Schüssel zu einem Teig verquirlen.',
