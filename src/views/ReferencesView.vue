@@ -5,7 +5,7 @@ import BackToSnacksLink from '../components/BackToSnacksLink.vue'
 
 <template>
   <CContainer>
-    <BackToSnacksLink />
+    <BackToSnacksLink class="page-actions"/>
     <h1 class="mt-3">Nachweise</h1>
     <p><a href='https://pngtree.com/freepng/a-whimsical-illustration-of-chocolate-chip-cookie-surrounded-by-sparkling-stars-and-colorful-candies_23353112.html' target='_blank' rel='noopener noreferrer'>favicon from pngtree.com</a></p>
     <p>"Cookie Madita" von Madita van Hülsen</p>
@@ -15,3 +15,9 @@ import BackToSnacksLink from '../components/BackToSnacksLink.vue'
     <p><a href='https://amzn.eu/d/0d4BTc3B' target='_blank' rel='noopener noreferrer'>Form für Bärentatzen von Amazon</a></p>
   </CContainer>
 </template>
+
+<style scoped>
+  .page-actions {
+    padding-top: 32px;
+  }
+</style>

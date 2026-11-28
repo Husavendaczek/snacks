@@ -19,9 +19,3 @@ import { RouterLink } from 'vue-router'
     </svg>
   </RouterLink>
 </template>
-
-<style scoped>
-a {
-  padding-top: 32px;
-}
-</style>

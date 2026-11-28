@@ -1,21 +1,61 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, ref } from 'vue'
 import { useRoute } from 'vue-router'
-import { CCard, CCardBody, CCardTitle, CCol, CContainer, CChip, CRow } from '@coreui/vue'
+import { CButton, CCard, CCardBody, CCardTitle, CCol, CContainer, CChip, CRow } from '@coreui/vue'
+import { useVueToPrint } from 'vue-to-print'
 import { snacks } from '../data/snacks'
 import BackToSnacksLink from '../components/BackToSnacksLink.vue'
 
 const route = useRoute()
+const printContent = ref<HTMLElement | null>(null)
 const snack = computed(() => {
   const id = route.params.id
   return typeof id === 'string' ? snacks.find((item) => item.id === id) : undefined
+})
+
+const getPrintContent = () => {
+  if (!printContent.value) {
+    throw new Error('Snack details are not available to print.')
+  }
+  return printContent.value
+}
+
+const { handlePrint } = useVueToPrint({
+  content: getPrintContent,
+  documentTitle: computed(() => snack.value?.name ?? 'Snack recipe'),
 })
 </script>
 
 <template>
   <CContainer>
-    <BackToSnacksLink />
-    <div v-if="snack" class="mt-3">
+    <div class="page-actions">
+      <BackToSnacksLink />
+      <CButton
+        v-if="snack"
+        color="primary"
+        aria-label="Rezept drucken"
+        title="Rezept drucken"
+        class="print-button"
+        @click="handlePrint"
+      >
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 24 24"
+          width="22"
+          height="22"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+          <path d="M7 14h10v7H7z" />
+          <path d="M17 11h.01" />
+        </svg>
+      </CButton>
+    </div>
+    <div v-if="snack" ref="printContent" class="print-content mt-3">
       <img :src="snack.image" :alt="snack.name" class="snack-detail-image bottom-spacing" />
       <CRow class="g-3 align-items-center bottom-spacing">
         <CCol md="6">
@@ -104,9 +144,9 @@ const snack = computed(() => {
         </CCol>
       </CRow>
 
-      <CRow class="bottom-spacing">
-        <CCol md="4">
-          <CCard class="h-100">
+      <CRow class="g-3 bottom-spacing">
+        <CCol md="8">
+          <CCard class="h-100 recipe-step">
             <CCardBody>
               <CCardTitle>Zutaten</CCardTitle>
               <ul>
@@ -117,17 +157,21 @@ const snack = computed(() => {
         </CCol>
       </CRow>
 
-      <CRow class="bottom-spacing">
-        
-      <CCard class="mb-3 bottom-spacing recipe-step">
-        <CCardBody>
-          <CCardTitle>Zubereitung</CCardTitle>
-          <ol>
-            <li v-for="recipeStep in snack.recipe" :key="recipeStep">{{ recipeStep }}</li>
-          </ol>
-        </CCardBody>
-      </CCard>
-      <CCol md="4" v-if="snack.secondImage">
+      <CRow class="g-3 bottom-spacing">
+        <CCol md="8">
+          <CCard class="h-100 recipe-step">
+            <CCardBody>
+              <CCardTitle>Zubereitung</CCardTitle>
+              <ol>
+                <li v-for="recipeStep in snack.recipe" :key="recipeStep">{{ recipeStep }}</li>
+              </ol>
+            </CCardBody>
+          </CCard>
+        </CCol>
+      </CRow>
+
+      <CRow v-if="snack.secondImage" class="g-3 bottom-spacing secondImage">
+        <CCol md="4">
           <CCard class="h-100">
             <CCardBody>
               <CCardTitle>Backform</CCardTitle>
@@ -142,12 +186,25 @@ const snack = computed(() => {
 </template>
 
 <style scoped>
+.page-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 32px;
+}
+
+.print-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .bottom-spacing {
   margin-bottom: 32px;
 }
 
 .recipe-step {
-  max-width: 680px;
+  max-width: 720px;
 }
 
 .snack-detail-image {
@@ -168,5 +225,43 @@ const snack = computed(() => {
   align-items: center;
   flex-wrap: wrap;
   gap: 0.5rem;
+}
+
+@media print {
+  .print-content {
+    color: #000;
+  }
+
+  .snack-detail-image {
+    height: 55mm;
+    margin-left: 0 !important;
+    object-fit: cover;
+  }
+
+  .bottom-spacing {
+    margin-bottom: 8mm;
+    margin-left: 8mm;
+    margin-right: 8mm;
+  }
+
+  .print-content :deep(.card) {
+    border: 1px solid #999;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+
+  .recipe-step {
+    max-width: none;
+  }
+
+  .print-content :deep(.badge) {
+    color: #000 !important;
+    background: transparent !important;
+    border: 1px solid #777;
+  }
+
+  .secondImage {
+    display: none;
+  }
 }
 </style>
