@@ -174,7 +174,7 @@ export const snacks: Snack[] = [
   {
     id: 'zimtsterne',
     name: 'Zimtsterne',
-    description: 'vegan, Mandeln, Haselnüsse',
+    description: 'vegan, glutenfrei, Mandeln, Haselnüsse',
     image: '/zimtsterne.jpg',
     ingredients: ['100g gemahlene Haselnüsse', '75g gemahlene Mandeln', '180g Puderzucker', '1 EL Zimt', '1 Prise Salz', '3 EL Zitronensaft', '2 EL Wasser'],
     preheat: generalPreheat,
@@ -184,7 +184,7 @@ export const snacks: Snack[] = [
       'Haselnüsse, Mandeln, 60g Puderzucker, Zimt, und Salz in einer Schüssel mischen. 1 EL Zitronensaft und Wasser hinzufügen und zu einem klebrigen Teig verarbeiten.',
       generalFridgeDuration + ' im Kühlschrank ruhen lassen.',
       'Backofen auf ' + generalPreheat + '°C Ober-/Unterhitze vorheizen.',
-      'Arbeitsfläche mit Mehl bestäuben und den Teig ca. 6mm dick ausrollen. Mit Sternformen ausstechen und auf ein mit Backpapier ausgelegtes Backblech legen.',
+      'Arbeitsfläche mit Puderzucker bestäuben und den Teig ca. 6mm dick ausrollen. Mit Sternformen ausstechen und auf ein mit Backpapier ausgelegtes Backblech legen.',
       'Im vorgeheizten Backofen bei ' + generalPreheat + '°C Ober-/Unterhitze ca. 6 Minuten backen.',
       '120g Puderzucker mit 2 EL Zitronensaft in einer kleinen Schüssel anrühren. Die abgekühlten Kekse mit Zitronenguss bestreichen.'
     ],
