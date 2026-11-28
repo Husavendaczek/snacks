@@ -9,8 +9,8 @@ export interface Snack {
   image: string
   secondImage?: string
   ingredients: string[]
-  preheat: number
-  bakingDuration: number
+  preheat?: number
+  bakingDuration?: number
   fridgeDuration?: string
   recipe: string[]
 }
@@ -171,6 +171,20 @@ export const snacks: Snack[] = [
       'Optional können die Ränder der Kekse in geschmolzener Schokolade und anschließend in Streuseln gewälzt werden.',
     ],
   },
+  {
+    id: 'waffeln',
+    name: 'Waffeln',
+    description: 'vegan',
+    image: '/zimtsterne.jpg',
+    ingredients: ['75g Puderzucker', '35g vegane Butter', '1 Prise Salz', '40ml geschmacksneutrales Öl', '300ml Sojamilch', '210g Mehl', '15g Vanillepuddingpulver', '12g Backpulver'],
+    recipe: [
+      'Puderzucker, Butter, Salz, Öl und Sojamilch in einer Schüssel zu einem Teig verquirlen.',
+      'Mehl, Vanillepuddingpulver und Backpulver hinzufügen und unterrühren bis es keine Klumpen mehr gibt.',
+      'Den Teig 10 Minuten quellen lassen.',
+      'Die Waffeln in einem Waffeleisen ausbacken.'
+    ],
+  },
+  
   {
     id: 'zimtsterne',
     name: 'Zimtsterne',
