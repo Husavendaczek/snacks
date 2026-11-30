@@ -31,6 +31,7 @@ import { snacks } from '../data/snacks'
     </CRow>
     <footer class="mt-5 pt-4 border-top text-center">
       <RouterLink :to="{ name: 'references' }">Nachweise</RouterLink>
+      <p class="mb-0">Nichtkommerzielle, private Website zu Unterhaltungszwecken. Alle Inhalte © Helen Bohleber, sofern nicht anders angegeben.</p>
     </footer>
   </CContainer>
 </template>
