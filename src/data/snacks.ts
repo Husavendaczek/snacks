@@ -54,6 +54,24 @@ export const snacks: Snack[] = [
     ],
   },
   {
+    id: 'baerentatzen2',
+    name: 'Bärentatzen',
+    description: 'glutenfrei, Mandeln, Haselnüsse, Schokolade',
+    image: '/baerentatzen_normal.jpg',
+    secondImage: '/backform.png',
+    ingredients: ['50g Zartbitterschokolade', '140g gemahlene Mandeln', '100g gemahlene Haselnüsse', '2 Eiweiß', '180g Puderzucker', '1 1/2 TL Zimt',  '4 EL Backkakao'],
+    preheat: generalPreheat,
+    bakingDuration: generalBakingDuration,
+    fridgeDuration: generalFridgeDuration,
+    recipe: [
+      'Schokolade fein reiben. Eiweiß mit Puderzucker halb steif schlagen. Mandeln, Haselnüsse, Schokolade, Zimt und Backakakao in einer Schüssel mischen. Die trockenen Zutaten mit dem Eiweiß steif schlagen.',
+      generalFridgeDuration + ' im Kühlschrank ruhen lassen.',
+      'Backofen auf ' + generalPreheat + '°C Ober-/Unterhitze vorheizen.',
+      'Kleine Kugeln formen und in einem Teller mit Zucker wälzen. Die Kugel in eine Form für Bärentatzen drücken, herausnehmen und auf ein mit Backpapier ausgelegtes Backblech legen. Alternativ mit der Hand länglich formen, flach drücken und mit einer Gabel einen Abdruck machen.',
+      'Im vorgeheizten Backofen bei ' + generalPreheat + '°C Ober-/Unterhitze ca. ' + generalBakingDuration + ' Minuten backen.'
+    ],
+  },
+  {
     id: 'einfacheKekse',
     name: 'Einfache Kekse',
     description: 'vegan, Mandeln, Schokolade',
@@ -184,7 +202,22 @@ export const snacks: Snack[] = [
       'Die Waffeln in einem Waffeleisen ausbacken.'
     ],
   },
-  
+  {
+    id: 'wespennester',
+    name: 'Wespennester',
+    description: 'glutenfrei, Mandeln, Schokolade',
+    image: '/wespennester.jpg',
+    ingredients: ['125g Schokolade', '3 Eiweiß', '170g Zucker', '1 Pck. Vanillezucker', '250g gehackte Mandeln'],
+    preheat: 140,
+    bakingDuration: 25,
+    recipe: [
+      'Backofen auf 140°C Ober-/Unterhitze vorheizen.',
+      'Schokolade fein reiben. Eiweiß steif schlagen. Zucker und Vanillezucker kurz unterschlagen.',
+      'Schokolade und Mandeln vorsichtig unterheben.',
+      'Teig als kleine Häufchen auf ein mit Backpapier ausgelegtes Backblech legen.',
+      'Im vorgeheizten Backofen bei 140°C Ober-/Unterhitze ca. 20-25 Minuten backen.'
+    ],
+  },
   {
     id: 'zimtsterne',
     name: 'Zimtsterne',

@@ -14,6 +14,7 @@ import BackToSnacksLink from '../components/BackToSnacksLink.vue'
     <p><a href='https://nataschakimberly.com/vegane-baerentatzen/#recipe' target='_blank' rel='noopener noreferrer'>Vegane Bärentatzen von Natascha Kimberly</a></p>
     <p><a href='https://amzn.eu/d/0d4BTc3B' target='_blank' rel='noopener noreferrer'>Form für Bärentatzen von Amazon</a></p>
     <p><a href='https://www.instagram.com/anna.fronek?gwpx=N2k4bmRiNzg4Z2kw' target='_blank' rel='noopener noreferrer'>Annas Waffeln</a></p>
+    <p>"Backhits der 60er - Retro Backen" von Dr. Oetker</p>
   </CContainer>
 </template>
 
